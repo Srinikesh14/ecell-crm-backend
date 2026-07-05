@@ -1,0 +1,44 @@
+[
+    {
+        "cohort": "2025-12",
+        "total_customers": 9,
+        "avg_engagement": 33.666666666666664,
+        "avg_churn_risk": 77.55555555555556
+    },
+    {
+        "cohort": "2026-01",
+        "total_customers": 99,
+        "avg_engagement": 48.494949494949495,
+        "avg_churn_risk": 61.26262626262626
+    },
+    {
+        "cohort": "2026-02",
+        "total_customers": 73,
+        "avg_engagement": 45.97260273972603,
+        "avg_churn_risk": 62.84931506849315
+    },
+    {
+        "cohort": "2026-03",
+        "total_customers": 85,
+        "avg_engagement": 45.2,
+        "avg_churn_risk": 63.6
+    },
+    {
+        "cohort": "2026-04",
+        "total_customers": 70,
+        "avg_engagement": 47.24285714285714,
+        "avg_churn_risk": 61.74285714285714
+    },
+    {
+        "cohort": "2026-05",
+        "total_customers": 80,
+        "avg_engagement": 48.8,
+        "avg_churn_risk": 60.375
+    },
+    {
+        "cohort": "2026-06",
+        "total_customers": 84,
+        "avg_engagement": 53.404761904761905,
+        "avg_churn_risk": 56.23809523809524
+    }
+]
